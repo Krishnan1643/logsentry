@@ -1,0 +1,20 @@
+2026-07-29T15:23:09.545310-04:00 kali systemd-logind[701]: suspend requested from client PID 2248 ('gnome-session-s') (unit user@1000.service)...
+2026-07-29T15:23:09.545899-04:00 kali systemd-logind[701]: The system will suspend now!
+2026-07-29T15:23:14.758957-04:00 kali systemd-logind[701]: Delay lock is active (UID 1000/krish, PID 2261/gnome-shell) but inhibitor timeout is reached.
+2026-07-29T15:23:17.823465-04:00 kali systemd-logind[701]: Operation 'suspend' finished.
+2026-07-29T15:23:21.199863-04:00 kali gdm-password]: gkr-pam: unlocked login keyring
+2026-07-29T15:23:44.949835-04:00 kali systemd-logind[701]: suspend requested from client PID 2248 ('gnome-session-s') (unit user@1000.service)...
+2026-07-29T15:23:44.950403-04:00 kali systemd-logind[701]: The system will suspend now!
+2026-07-29T15:23:49.817768-04:00 kali systemd-logind[701]: Operation 'suspend' finished.
+2026-07-29T15:23:55.282831-04:00 kali unix_chkpwd[26924]: password check failed for user (krish)
+2026-07-29T15:23:55.283583-04:00 kali gdm-password]: pam_unix(gdm-password:auth): authentication failure; logname=krish uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=krish
+2026-07-29T15:24:00.726837-04:00 kali unix_chkpwd[26933]: password check failed for user (krish)
+2026-07-29T15:24:00.727736-04:00 kali gdm-password]: pam_unix(gdm-password:auth): authentication failure; logname=krish uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=krish
+2026-07-29T15:24:06.327567-04:00 kali unix_chkpwd[26941]: password check failed for user (krish)
+2026-07-29T15:24:06.328261-04:00 kali gdm-password]: pam_unix(gdm-password:auth): authentication failure; logname=krish uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=krish
+2026-07-29T15:24:11.473771-04:00 kali gdm-password]: gkr-pam: unlocked login keyring
+2026-07-29T15:25:01.882597-04:00 kali CRON[27784]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-07-29T15:25:01.887287-04:00 kali CRON[27784]: pam_unix(cron:session): session closed for user root
+2026-07-29T15:33:04.102250-04:00 kali systemd-logind[701]: Watching system buttons on /dev/input/event11 (Compx 2.4G Receiver)
+2026-07-29T15:33:04.115971-04:00 kali systemd-logind[701]: Watching system buttons on /dev/input/event14 (Compx 2.4G Receiver Consumer Control)
+2026-07-29T15:33:04.117138-04:00 kali systemd-logind[701]: Watching system buttons on /dev/input/event15 (Compx 2.4G Receiver System Control)
